@@ -124,7 +124,7 @@ Enter the required transaction feature values and click the Predict button to vi
 ![Prediction Result](prediction.png)
 
 ### Application Output
-![Full Result](full%20result.png)
+![Application Output](full%20result.png)
 
 ## Learning Outcomes
 
